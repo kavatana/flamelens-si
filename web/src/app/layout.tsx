@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import { SiProvider } from "@/components/si-chat";
 import { SiteHeader } from "@/components/site-header";
+import { SiteAnalytics } from "@/components/site-analytics";
 import { getInvestigations, getReference } from "@/lib/data";
 import { kpa, pct } from "@flamelens/shared/format";
 import { fromPreset, toQuery } from "@/lib/scenario";
@@ -49,6 +50,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             </p>
           </div>
         </footer>
+        <SiteAnalytics />
       </body>
     </html>
   );
