@@ -100,6 +100,10 @@ The site runs without any service key: the SI then serves prepared answers whose
 | `POST /v1/feedback` | Records that a visitor marked an analysis or an answer as not helpful |
 | `POST /v1/speak` | An answer read aloud, as MP3 |
 
+## Website traffic
+
+Vercel Web Analytics records page visits on `flamelens.si` and `www.flamelens.si`, including aggregate country and referrer reports. The tracking component removes query strings and fragments and sends no question or voice content. Other hostnames are excluded. Collection starts with the December 1, 2026 analytics deployment; it cannot recover earlier visits or identify judges.
+
 ## When NASA changes something
 
 Each kind of change touches one place.
